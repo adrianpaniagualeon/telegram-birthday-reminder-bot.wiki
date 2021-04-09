@@ -1,0 +1,4 @@
+- Abre [Google Calendar](https://calendar.google.com/calendar/u/0/r?hl=es&pli=1) en un ordenador.
+- Arriba a la derecha, haz clic en Configuración 
+- Haz clic en el nombre del calendario que quieras compartir.
+- Busca el campo "ID del calendario".
