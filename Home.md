@@ -11,3 +11,4 @@ Bienvenido a la Wiki del Bot
 * [¿Cómo obtener mi Chat ID?](https://github.com/adrianpaniagualeon/telegram-birthday-reminder-bot/wiki/%C2%BFC%C3%B3mo-obtener-mi-Chat-ID%3F)
 * [¿Cómo puedo ejecutar el script con Github Actions?](https://github.com/adrianpaniagualeon/telegram-birthday-reminder-bot/wiki/%C2%BFC%C3%B3mo-puedo-ejecutar-el-script-con-Github-Actions%3F)
 
+Si tienes alguna duda, enviame un email 
