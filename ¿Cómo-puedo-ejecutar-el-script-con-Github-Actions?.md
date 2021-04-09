@@ -14,6 +14,7 @@ Pulsa sobre "New repository secret" y añade los datos uno a uno de la siguiente
 |TOKENTELEGAM|El Token del Bot de Telegram|[Más Información](https://github.com/adrianpaniagualeon/telegram-birthday-reminder-bot/wiki/%C2%BFC%C3%B3mo-crear-un-Bot-de-Telegram%3F)
 
 El resultado tiene que quedarte así:
+
 ![Github Secrets](https://i.imgur.com/lPV1kOs.jpg)
 
 
