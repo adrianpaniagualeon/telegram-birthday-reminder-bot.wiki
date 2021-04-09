@@ -1,0 +1,4 @@
+- Abre [Google Calendar](https://calendar.google.com/calendar/u/0/r?hl=es&pli=1) en un ordenador.
+- A la izquierda, junto a "Otros calendarios", haz clic en Añadir otros calendarios Añadir y luego Crear un calendario.
+- Escribe un nombre para tu calendario
+- Haz clic en Crear calendario.
