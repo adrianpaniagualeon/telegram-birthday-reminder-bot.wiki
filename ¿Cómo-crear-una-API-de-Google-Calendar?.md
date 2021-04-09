@@ -1,0 +1,12 @@
+- Abre [Google Developers Console](https://console.cloud.google.com/apis/dashboard)
+- En el menú superior haz click en "Selecciona un Proyecto" y después "Proyecto Nuevo".
+- Dé un nombre a su proyecto, acepte los términos y haga clic en Crear.
+- En el panel de Google Developers Console, seleccione "Habilitar API y Servicios" .
+- Seleccione "Google Calendar Api". Luego haga clic en Haga clic en Habilitar.
+- Vaya a la pestaña de "Credenciales" y a continuación en "Configurar pantalla de consentimiento"
+- Establezca el Tipo de usuario en Externo y haga clic en Crear.
+- Ingrese el nombre de la aplicación (no es importante), el correo electrónico de asistencia al usuario y el correo electrónico de asistencia al desarrollador. Debe de ser un correo electrónico válido.
+- Haz click en "Agregar Permisos" y selecciona todos. Después dale a "Actualizar" y a "Guardar y Continuar".
+- Te saldrá una nueva ventana, haz click en "Guardar y continuar" y "Volver al Panel".
+- Seleccione Credenciales en el menú de la izquierda, haga clic en Crear credenciales y luego seleccione Clave de API.
+- Guarda la clave de API en un lugar seguro.
