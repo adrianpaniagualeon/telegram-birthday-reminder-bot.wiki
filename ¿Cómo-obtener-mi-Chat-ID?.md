@@ -1,0 +1,2 @@
+Para encontrar tu Chat ID, envia `/start` a [@chatid_echo_bot](https://t.me/chatid_echo_bot). El número que te devuelve es tu Chat ID.
+Si necesitas el Chat ID de un grupo, simplemente añade el bot al grupo y envia `/start`
