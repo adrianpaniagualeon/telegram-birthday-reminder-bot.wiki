@@ -1,0 +1,7 @@
+- Abre [Google Calendar](https://calendar.google.com/calendar/u/0/r?hl=es&pli=1) en un ordenador.
+- En la esquina superior izquierda, haz clic en Crear Añadir.
+- Selecciona el calendario que creamos anteriormente para los cumpleaños.
+- Escribe el título del evento, en este caso el nombre del cumpelañero.
+- Selecciona "Repetir Anualmente"
+- Selecciona "Todo el día" como duración del evento.
+- Al principio de la página, haz clic en Guardar.
