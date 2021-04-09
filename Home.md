@@ -1,1 +1,1 @@
-Welcome to the telegram-birthday-reminder-bot wiki!
+Bienvenido a la Wiki del Bot
