@@ -13,4 +13,4 @@ Pulsa sobre "New repository secret" y añade los datos uno a uno de la siguiente
 |KEYCALENDAR|La Clave API de Google Calendar|[Más Información](https://github.com/adrianpaniagualeon/telegram-birthday-reminder-bot/wiki/%C2%BFC%C3%B3mo-crear-una-API-de-Google-Calendar%3F)
 |TOKENTELEGAM|El Token del Bot de Telegram|[Más Información](https://github.com/adrianpaniagualeon/telegram-birthday-reminder-bot/wiki/%C2%BFC%C3%B3mo-crear-un-Bot-de-Telegram%3F)
 
-Después solo tiene que esperar a que sean las 12:00 am para que se ejecute la acción. Puedes cambiar la hora en el archivo `/.github/workflows/action.yaml`
+Después solo tiene que esperar a que sean las 11:00(UTC) para que se ejecute la acción. Puedes cambiar la hora en el archivo `/.github/workflows/action.yaml`
