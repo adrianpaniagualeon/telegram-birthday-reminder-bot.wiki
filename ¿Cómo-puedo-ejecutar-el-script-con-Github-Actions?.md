@@ -18,4 +18,4 @@ El resultado tiene que quedarte así:
 ![Github Secrets](https://i.imgur.com/lPV1kOs.jpg)
 
 
-Después solo tiene que esperar a que sean las 11:00(UTC) para que se ejecute la acción. Puedes cambiar la hora en el archivo `/.github/workflows/action.yaml`
+Después solo tiene que esperar a que sean las 10:00(UTC) para que se ejecute la acción. Puedes cambiar la hora en el archivo `/.github/workflows/action.yaml`
